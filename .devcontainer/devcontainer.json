@@ -1,4 +1,4 @@
-{
+clone15{
   "name": "Stop-sim-clone-and-imei-numbers",
   "build": {
     "dockerfile": "Dockerfile"
